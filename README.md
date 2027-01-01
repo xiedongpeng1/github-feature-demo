@@ -1,5 +1,7 @@
 # github-feature-demo
 
+[![Demo CI](https://github.com/xiedongpeng1/github-feature-demo/actions/workflows/demo.yml/badge.svg?branch=main)](https://github.com/xiedongpeng1/github-feature-demo/actions/workflows/demo.yml)
+
 > 在 `xiedongpeng1` 个人 GitHub 账号中完成的一次功能实战演示。
 
 这个仓库不是静态说明书，而是一个可以点开每一项记录的真实示例：
@@ -24,3 +26,10 @@
 
 ---
 由 `xiedongpeng1` 账号中的 GitHub 实战演示自动创建。
+
+## 完整实践记录
+
+- [GitHub 功能演示报告](DEMO_REPORT.md)：逐项记录实际完成的演示、链接与尚未覆盖的功能。
+
+- [Issue #4：为演示站增加「功能搜索」](https://github.com/xiedongpeng1/github-feature-demo/issues/4)
+- [Issue #5：补充 Actions 工作流状态徽章](https://github.com/xiedongpeng1/github-feature-demo/issues/5)
