@@ -18,7 +18,7 @@
 | `.github/workflows/demo.yml` | GitHub Actions 自动检查 |
 | `docs/hello-github.md` | 从功能分支提交并在 PR 中合并的示例文档 |
 
-## 在线演示页
+- **示例指南**：[从零开始：跟着这个仓库学 GitHub](docs/hello-github.md)\n\n## 在线演示页
 
 部署成功后：<https://xiedongpeng1.github.io/github-feature-demo/>
 
