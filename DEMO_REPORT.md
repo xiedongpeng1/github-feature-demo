@@ -21,7 +21,7 @@
 - [Issue #1](https://github.com/xiedongpeng1/github-feature-demo/issues/1)：新增演示指南。
 - 给 Issue 设置了负责人（自己）、3 个标签、里程碑 `v1.0.0 · 首个功能演示版`，添加了一条评论和一个 🚀 表情回应，正文使用任务清单。
 - PR 描述写入 `Closes #1`；PR 合并后，Issue #1 自动关闭，状态原因为 `completed`。
-- [Issue #4](https://github.com/xiedongpeng1/github-feature-demo/issues/4) 和 [Issue #5](https://github.com/xiedongpeng1/github-feature-demo/issues/5) 是留给后续规划的两个开放示例。
+- [Issue #4](https://github.com/xiedongpeng1/github-feature-demo/issues/4) 仍作为待规划示例保持开放；[Issue #5](https://github.com/xiedongpeng1/github-feature-demo/issues/5) 在添加徽章后通过评论说明并手动关闭。
 
 ## 4. 分支、提交与 Pull Request
 
@@ -65,7 +65,7 @@
 ## 10. 其他已演示的小功能
 
 - **Star / Topics / 主页链接**：为演示仓库设置主题标签与主页地址，并在本账号内加了 Star。
-- **通知订阅**：作为仓库所有者，默认订阅该仓库的动态。
+- **通知订阅（Watching）**：实际将仓库设为 Watching，接收该仓库的通知。
 - **差异比较与 PR 文件视图**：在 PR #2 中可见 `README.md` 与 `docs/hello-github.md` 的变更。
 - **自动部署流水线**：GitHub Pages 的两次 `pages build and deployment` 运行均由 GitHub 记录在 Actions 中。
 
