@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub 功能演示 · xiedongpeng1</title>
+  <style>
+    :root { color-scheme: dark; --bg:#080d1a; --card:#111a2e; --line:#26324d; --text:#e8eef8; --muted:#94a3b8; --accent:#58a6ff; --ok:#3fb950; --purple:#a371f7; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif; color:var(--text); background: radial-gradient(circle at 15% 10%, #172554 0, transparent 42%), radial-gradient(circle at 90% 20%, #2e1065 0, transparent 38%), var(--bg); }
+    main { max-width:1080px; margin:0 auto; padding:64px 24px 80px; }
+    .eyebrow { display:inline-flex; gap:8px; align-items:center; border:1px solid var(--line); border-radius:999px; padding:7px 13px; color:#bcd7ff; font-size:13px; letter-spacing:.04em; }
+    .dot { width:8px; height:8px; border-radius:50%; background:var(--ok); box-shadow:0 0 16px var(--ok); }
+    h1 { font-size:clamp(38px,6vw,72px); line-height:1.08; margin:24px 0 18px; letter-spacing:-.035em; }
+    h1 span { color:var(--accent); }
+    .lead { font-size:18px; line-height:1.8; color:#b7c4d9; max-width:760px; margin:0 0 34px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:44px; }
+    a.btn, button { border:1px solid var(--line); border-radius:11px; padding:11px 17px; color:var(--text); background:#111b31; text-decoration:none; font:inherit; cursor:pointer; }
+    a.primary { background:#1f6feb; border-color:#388bfd; }
+    button:hover, a.btn:hover { filter:brightness(1.15); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(225px,1fr)); gap:14px; }
+    .card { display:block; color:inherit; text-decoration:none; background:linear-gradient(160deg, rgba(18,29,50,.95), rgba(13,21,38,.95)); border:1px solid var(--line); border-radius:17px; padding:22px; transition:transform .15s, border-color .15s; }
+    .card:hover { transform:translateY(-3px); border-color:#4267a9; }
+    .icon { width:38px; height:38px; display:grid; place-items:center; border-radius:10px; background:#162b4a; color:#79c0ff; font-weight:700; margin-bottom:16px; }
+    .card h2 { margin:0 0 8px; font-size:18px; }
+    .card p { margin:0; font-size:14px; line-height:1.7; color:var(--muted); }
+    .meta { margin-top:22px; color:#7f8ea5; font-size:13px; }
+    .done { color:#7ee787; }
+    footer { margin-top:42px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:space-between; color:#8190a7; font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow"><span class="dot"></span> LIVE · GitHub Pages</div>
+    <h1>GitHub 功能<br><span>实战演示站</span></h1>
+    <p class="lead">这是一个由 GitHub 仓库直接发布的静态页面。页面本身、背后的代码、提交历史、Issue 和部署流水线，都在 <strong>xiedongpeng1</strong> 的账号里真实存在。</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/xiedongpeng1/github-feature-demo">查看源代码 →</a>
+      <a class="btn" href="https://github.com/xiedongpeng1/github-feature-demo/issues/1">Issue #1</a>
+      <a class="btn" href="https://github.com/xiedongpeng1/github-feature-demo/pull/2">Pull Request #2</a>
+      <button type="button" onclick="counter()">👍 体验页面交互 <span id="count">0</span></button>
+    </div>
+    <section class="grid" aria-label="演示功能">
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo/issues/1"><div class="icon">01</div><h2>Issue 与里程碑</h2><p>提出需求，设置标签、负责人、里程碑、评论和任务清单。</p><div class="meta done">✓ 已自动关闭</div></a>
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo/pull/2"><div class="icon">02</div><h2>分支与 Pull Request</h2><p>在独立分支提交两份改动，审查并合并到 main。</p><div class="meta done">✓ 已合并</div></a>
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo/actions"><div class="icon">03</div><h2>GitHub Actions</h2><p>推送后自动检出代码、执行检查并上传构建产物。</p><div class="meta done">✓ 已配置</div></a>
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo/releases/latest"><div class="icon">04</div><h2>Release</h2><p>给一个已完成的提交打标签，发布带说明的版本。</p><div class="meta done">✓ 已发布</div></a>
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo/blob/main/docs/hello-github.md"><div class="icon">05</div><h2>Markdown 文档</h2><p>代码、表格、链接、任务清单和代码块都由 GitHub 渲染。</p><div class="meta done">✓ 可阅读</div></a>
+      <a class="card" href="https://github.com/xiedongpeng1/github-feature-demo"><div class="icon">06</div><h2>Pages 自动发布</h2><p>这个首页来自 index.html，由 GitHub Pages 提供 HTTPS 访问。</p><div class="meta done">✓ 你正在访问</div></a>
+    </section>
+    <footer><span>Repository: github-feature-demo</span><span id="clock">静态页面 · 点击按钮可体验 JavaScript 交互</span></footer>
+  </main>
+  <script>
+    function counter() { document.getElementById("count").textContent = Number(document.getElementById("count").textContent) + 1; }
+    setInterval(() => { document.getElementById("clock").textContent = "浏览器本地时间：" + new Date().toLocaleTimeString("zh-CN"); }, 1000);
+  </script>
+</body>
+</html>
