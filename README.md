@@ -1,2 +1,26 @@
 # github-feature-demo
-GitHub 个人账号功能演示仓库：Issue、分支、PR、Actions、Pages 与 Release。
+
+> 在 `xiedongpeng1` 个人 GitHub 账号中完成的一次功能实战演示。
+
+这个仓库不是静态说明书，而是一个可以点开每一项记录的真实示例：
+
+- **Issue**：提出需求、设置负责人/标签/里程碑、评论并随 PR 自动关闭。
+- **分支与 Pull Request**：在独立分支提交文档改动，审查后合并到 `main`。
+- **GitHub Actions**：推送代码后自动运行 CI，并上传构建产物。
+- **GitHub Pages**：把仓库里的静态页面发布成网站。
+- **Discussions / Projects / Releases**：讨论、任务看板与版本发布。
+
+## 目录
+
+| 路径 | 用途 |
+| --- | --- |
+| `index.html` | GitHub Pages 演示首页 |
+| `.github/workflows/demo.yml` | GitHub Actions 自动检查 |
+| `docs/hello-github.md` | 从功能分支提交并在 PR 中合并的示例文档 |
+
+## 在线演示页
+
+部署成功后：<https://xiedongpeng1.github.io/github-feature-demo/>
+
+---
+由 `xiedongpeng1` 账号中的 GitHub 实战演示自动创建。
